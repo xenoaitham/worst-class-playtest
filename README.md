@@ -1,20 +1,18 @@
-# Worst Class | Android playtest 0.5.1
+# Worst Class | Android playtest 0.6.0
 
-[Download Worst Class for Android](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.5.1-test/WorstClass.apk) · [Test release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.5.1-test)
+[Download Worst Class for Android](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.0-test/WorstClass.apk) · [Test release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.0-test)
 
 Install this update over the previous APK on every phone. This is a sideloaded Android test for ARM devices. Voice chat is optional and starts off.
 
-## Get future updates
+## Update from 0.5.1
 
-Install this GitHub build once, even if you tried the earlier local 0.5.1 APK. Open the downloaded APK and tap **Update**. Keep your existing installation to retain your profile and friends.
-
-Starting with this build, the home menu checks GitHub for newer playtests. Tap **Download update** to open the APK download in your browser, or **Later** to keep playing. You can also tap **Check for updates** on the home screen. Android asks you to approve installation.
+If you installed 0.5.1 from GitHub, open the home menu while online. Tap **Download update** when prompted or use **Check for updates**. If you installed the earlier local 0.5.1 build without the checker, download the APK above. Open it and tap **Update**. Keep the game installed to retain your friends and profile.
 
 ## What to try
 
-- Choose any empty chair, switch desks and reopen the drawer. Tap one of two models to hold it. Your remaining items follow you between desks.
-- Eat the banana and throw the peel into the teacher’s path. Try pranks against classmates and the teacher.
-- Look down in first person, try both teacher attacks, crawl between chairs and watch the practice teacher patrol. Check door frames and staff-room furniture for flicker.
+- Check the phone language on first launch. Open **Settings > Language** to choose from 50 languages or restore the system language. Please report awkward translations or clipped text.
+- Enable **Voice chat** while hosting. Allow microphone access when Android asks, then turn on **Microphone** to speak. Joining players can request access using the microphone button.
+- Try a rematch and check the loading bar and waiting screen while other players connect.
 
 ## Turn on Android notifications
 
