@@ -1,14 +1,18 @@
-# Worst Class | Android playtest 0.6.0
+# Worst Class | Android playtest 0.6.1
 
-[Download Worst Class for Android](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.0-test/WorstClass.apk) · [Test release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.0-test)
+[Download Worst Class for Android](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.1-test/WorstClass.apk) · [Test release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.1-test)
 
 Install this update over the previous APK on every phone. This is a sideloaded Android test for ARM devices. Voice chat is optional and starts off.
 
-## Update from 0.5.1
+## Update from 0.6.0
 
-If you installed 0.5.1 from GitHub, open the home menu while online. Tap **Download update** when prompted or use **Check for updates**. If you installed the earlier local 0.5.1 build without the checker, download the APK above. Open it and tap **Update**. Keep the game installed to retain your friends and profile.
+If you installed 0.6.0, open the home menu while online. Tap **Download update** when prompted or use **Check for updates**. You can also download the APK above, open it, and tap **Update**. Keep the game installed to retain your friends and profile.
 
 ## What to try
+
+- Check both teachers’ hands. Hit and throw while looking forward and down.
+- Hold pranks while seated, standing, and crawling. Check hand shape, item grip, and whether your body blocks the view.
+
 
 - Check the phone language on first launch. Open **Settings > Language** to choose from 50 languages or restore the system language. Please report awkward translations or clipped text.
 - Enable **Voice chat** while hosting. Allow microphone access when Android asks, then turn on **Microphone** to speak. Joining players can request access using the microphone button.
