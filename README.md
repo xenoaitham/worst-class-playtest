@@ -1,22 +1,18 @@
-# Worst Class | Android playtest 0.6.1
+# Worst Class | Android playtest 0.6.2
 
-[Download Worst Class for Android](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.1-test/WorstClass.apk) · [Test release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.1-test)
+[Download Worst Class for Android](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.2-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.2-test)
 
-Install this update over the previous APK on every phone. This is a sideloaded Android test for ARM devices. Voice chat is optional and starts off.
-
-## Update from 0.6.0
-
-If you installed 0.6.0, open the home menu while online. Tap **Download update** when prompted or use **Check for updates**. You can also download the APK above, open it, and tap **Update**. Keep the game installed to retain your friends and profile.
+Install over the current app and tap **Update** to keep your profile and friends. Players on 0.6.1 can also use **Check for updates** from the home menu. Update every phone before testing.
 
 ## What to try
 
-- Check both teachers’ hands. Hit and throw while looking forward and down.
-- Hold pranks while seated, standing, and crawling. Check hand shape, item grip, and whether your body blocks the view.
+- Tap the new **Developed by Mazen Haitham** splash to skip it. New players see an illustrated introduction after choosing a name. Returning players can open **Guide** from the home screen. Swipe across the introduction and scroll vertically in the in-game handbook.
+- The host can tap **Teacher** beside any player. Tap again to restore the random draw. Try a rematch to rotate teachers.
+- Try the larger pranks while seated, standing and crawling. Check the phone, disguise glasses and banana. Look for gaps between hands and items.
+- Check the teacher's resting arm, carry pose and view near walls. Try a rescue and a banana slip.
+- Move and look together, open the menu and resume. Check that movement stops when you lift your finger.
 
-
-- Check the phone language on first launch. Open **Settings > Language** to choose from 50 languages or restore the system language. Please report awkward translations or clipped text.
-- Enable **Voice chat** while hosting. Allow microphone access when Android asks, then turn on **Microphone** to speak. Joining players can request access using the microphone button.
-- Try a rematch and check the loading bar and waiting screen while other players connect.
+Please include your phone model, Android version, game mode, role and steps with any screenshot. This is a friends playtest. Voice chat is optional and starts off.
 
 ## Turn on Android notifications
 
