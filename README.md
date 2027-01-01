@@ -1,12 +1,16 @@
-# Worst Class | Android playtest 0.6.3
+# Worst Class | Android playtest 0.6.4
 
-[Download the Android APK](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.3-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.3-test)
+[Download the Android APK](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.4-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.4-test)
 
 Install this APK over your existing app. Tap **Update** and keep your profile and friends. Everyone in a room needs the same game version.
 
+## Hall passes
+
+When offered, tap Raise Hand. Teachers can approve the request or let it expire. On an approved trip, students earn two points per ten seconds of phone use, up to six. Teachers can follow and check a stall. Watch for the yellow splash and slippery floor.
+
 ## In-game updates
 
-This build adds the patch installer. For future compatible patches, choose **Download update** in the game. The download can resume after an interruption. The game verifies the signed patch before restarting. If the first launch fails before reaching the lobby, reopen the game to return to the previous version. Android or engine changes will still require an APK.
+This release requires the full APK. For future compatible patches, choose **Download update** in the game. The download can resume after an interruption. The game verifies the signed patch before restarting. If the first launch fails before reaching the lobby, reopen the game to return to the previous version. Android or engine changes will still require an APK.
 
 ## Voice chat
 
@@ -31,7 +35,7 @@ For testing, use a phone with Google Play services and an internet connection. O
 3. Choose **Host Room**, then **Create online room**. Tap **Invite friends** and choose **Invite**. Your friend can also choose **Ask to join** while you are hosting.
 4. After approval, the guest checks the microphone setting and taps **Join room**. The host starts once all players appear. Keep the host phone in the game.
 
-You can also use **Share** or **Copy link** in an online room. On Android, opening a recognized room link joins with the microphone off. If your chat app does not make the link clickable, paste it into **Join with code** or enter the eight-character code. Everyone should update to get free seating and banana traps. Mixed rooms with 0.4.0 use the previous seating and prank rules.
+You can also use **Share** or **Copy link** in an online room. On Android, opening a recognized room link joins with the microphone off. If your chat app does not make the link clickable, paste it into **Join with code** or enter the eight-character code.
 
 Friend codes identify a profile. Room codes let anyone with the code enter an unlocked room. Both have eight characters and go in different places. For a one-time game, use **Join with code**. The **Nearby** tab and six-character room codes still work on the same local network.
 
