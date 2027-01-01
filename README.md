@@ -1,18 +1,20 @@
-# Worst Class | Android playtest 0.6.2
+# Worst Class | Android playtest 0.6.3
 
-[Download Worst Class for Android](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.2-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.2-test)
+[Download the Android APK](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.3-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.3-test)
 
-Install over the current app and tap **Update** to keep your profile and friends. Players on 0.6.1 can also use **Check for updates** from the home menu. Update every phone before testing.
+Install this APK over your existing app. Tap **Update** and keep your profile and friends. Everyone in a room needs the same game version.
 
-## What to try
+## In-game updates
 
-- Tap the new **Developed by Mazen Haitham** splash to skip it. New players see an illustrated introduction after choosing a name. Returning players can open **Guide** from the home screen. Swipe across the introduction and scroll vertically in the in-game handbook.
-- The host can tap **Teacher** beside any player. Tap again to restore the random draw. Try a rematch to rotate teachers.
-- Try the larger pranks while seated, standing and crawling. Check the phone, disguise glasses and banana. Look for gaps between hands and items.
-- Check the teacher's resting arm, carry pose and view near walls. Try a rescue and a banana slip.
-- Move and look together, open the menu and resume. Check that movement stops when you lift your finger.
+This build adds the patch installer. For future compatible patches, choose **Download update** in the game. The download can resume after an interruption. The game verifies the signed patch before restarting. If the first launch fails before reaching the lobby, reopen the game to return to the previous version. Android or engine changes will still require an APK.
 
-Please include your phone model, Android version, game mode, role and steps with any screenshot. This is a friends playtest. Voice chat is optional and starts off.
+## Voice chat
+
+Enable **Voice chat** when hosting. Grant microphone permission, then tap **Microphone** to speak. If you previously muted playback, open **Menu** and tap **Unmute**.
+
+Students can whisper to the nearest classmate they face within 2.2 m. A teacher within 2.2 m can overhear a whisper from any direction. Walls block sound. Teachers can speak to students up to 19 m away. Test with headphones, first close together and then farther apart.
+
+Please report your phone model, Android version, host or guest role and what each person heard. Physical phone testing is still needed.
 
 ## Turn on Android notifications
 
