@@ -1,6 +1,6 @@
-# Worst Class | Android playtest 0.6.5
+# Worst Class | Android playtest 0.6.6
 
-[Download the Android APK](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.5-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.5-test)
+[Download the Android APK](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.6-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.6-test)
 
 Install this APK over your existing app. Tap **Update** and keep your profile and friends. Everyone in a room needs the same game version.
 
