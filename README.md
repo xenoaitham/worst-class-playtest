@@ -1,10 +1,12 @@
-# Worst Class | Android playtest 0.6.4
+# Worst Class | Android playtest 0.6.5
 
-[Download the Android APK](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.4-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.4-test)
+[Download the Android APK](https://github.com/xenoaitham/worst-class-playtest/releases/download/v0.6.5-test/WorstClass.apk) · [Release and checksum](https://github.com/xenoaitham/worst-class-playtest/releases/tag/v0.6.5-test)
 
 Install this APK over your existing app. Tap **Update** and keep your profile and friends. Everyone in a room needs the same game version.
 
 ## Hall passes
+
+The two restroom entrances are now next to each other across from the classroom. Students can open an empty stall without a pass. Tap the stall button, press J or use controller Y. Only approved visits earn phone points.
 
 When offered, tap Raise Hand. Teachers can approve the request or let it expire. On an approved trip, students earn two points per ten seconds of phone use, up to six. Teachers can follow and check a stall. Watch for the yellow splash and slippery floor.
 
